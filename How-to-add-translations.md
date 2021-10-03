@@ -1,0 +1,1 @@
+This template includes custom logic that adds translations and multi language support.
