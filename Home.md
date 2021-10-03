@@ -8,7 +8,7 @@ This wiki tries to make a great presentation of this React template and also tri
 - React custom hooks
 - React goodies
 
-## How to
+## How to guides
 
 - How to start a new project
 - How to add a new icon
