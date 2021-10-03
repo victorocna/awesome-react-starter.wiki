@@ -15,3 +15,14 @@ This wiki tries to make a great presentation of this React template and also tri
 - How to conditionally add classes
 - How to add dark mode
 - How to add translations
+
+## Packages used
+
+- `next`: the React framework for production
+- `tailwindcss` for utility-first classes
+- `axios` for managing API requests
+- `formik` for managing forms
+- `date-fns` for managing dates
+- `react-hot-toast` for managing user notifications
+- `store2` for managing local storage
+- and many others
