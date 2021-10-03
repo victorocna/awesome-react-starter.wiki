@@ -1,6 +1,4 @@
-Welcome to the awesome-react-starter wiki!
-
-This wiki tries to make a great presentation of this React template and also tries to answer some common questions written as How to short articles
+Welcome to the awesome-react-starter wiki! This wiki tries to make a great presentation of this React template and also tries to answer some common questions written as "How to" short articles. 
 
 ## Main topics
 
