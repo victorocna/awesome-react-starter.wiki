@@ -1,0 +1,1 @@
+This template includes [Formik](https://formik.org) by default and you can add Formik to any static form using this guide:
