@@ -18,7 +18,7 @@ This wiki tries to make a great presentation of this React template and also tri
 
 ## Packages used
 
-- `next`: the React framework for production
+- `next` the React framework for production
 - `tailwindcss` for utility-first classes
 - `axios` for managing API requests
 - `formik` for managing forms
