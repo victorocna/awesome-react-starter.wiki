@@ -13,5 +13,5 @@ This wiki tries to make a great presentation of this React template and also tri
 - How to start a new project
 - How to add a new icon
 - How to conditionally add classes
-- How to add dark mode support
-- How to add multi language support
+- How to add dark mode
+- How to add translations
