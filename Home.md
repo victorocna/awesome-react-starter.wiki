@@ -13,6 +13,7 @@ Welcome to the awesome-react-starter wiki! This wiki tries to make a great prese
 - How to conditionally add classes
 - How to add dark mode
 - How to add translations
+- and many more
 
 ## Packages used
 
@@ -23,4 +24,4 @@ Welcome to the awesome-react-starter wiki! This wiki tries to make a great prese
 - `date-fns` for managing dates
 - `react-hot-toast` for managing user notifications
 - `store2` for managing local storage
-- and many others
+- and many more
