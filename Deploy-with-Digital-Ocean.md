@@ -2,7 +2,7 @@ To deploy this project with Digital Ocean Apps and to take advantage of CI/CD wo
 
 ## Before you start
 
-Make sure every of these requirements is met
+Make sure all of these requirements are met before you create a new Digital Ocean App:
 
 1. You have the correct access rights to the Digital Ocean Team.
 If you do not have access or do not know what Digital Ocean Teams are contact one of the authors.
@@ -53,6 +53,6 @@ An easier step. Edit or confirm the app name as it will appear in the Digital Oc
 
 Review and confirm everything. Click on `Create resources` when ready and watch your deployment go live.
 
-After the app went live make sure to edit the skipped environment variables and to test your app.
+After the app went live make sure to add the skipped environment variables and to test your app.
 
 **That's all folks!**
