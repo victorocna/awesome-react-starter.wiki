@@ -13,6 +13,7 @@ Welcome! This wiki tries to make a great presentation of this React template and
 - How to conditionally add classes
 - How to add dark mode
 - How to add translations
+- How to implement complex forms
 - and many more
 
 ## Packages used
