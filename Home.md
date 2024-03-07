@@ -3,6 +3,8 @@ Welcome! This wiki tries to make a great presentation of this React template and
 ## Main topics
 
 - Project structure
+- Formik fields
+- Formik forms
 - React custom hooks
 - React goodies
 
