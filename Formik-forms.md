@@ -1,6 +1,6 @@
 Forms are the main way any user inputs data in any front-end app. This makes forms one of the most important components of any front-end app.
 
-We at Chess Coders use Formik and Yup NPM packages to handle forms.
+We use Formik and Yup NPM packages to handle forms.
 
 A simple Formik form should have these elements:
 
