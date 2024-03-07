@@ -1,7 +1,7 @@
 Form fields come in a variety of shapes and sizes. The can be as simple as a text input and as complex as
 an autocomplete that depends on another autocomplete.
 
-We at Chess Coders have the following form fields and React components sorted alphabetically:
+We have the following form fields and React components sorted alphabetically:
 
 - `AsyncCombobox` - a combobox with dynamic data
 - `AsyncDropdown` - a dropdown with dynamic data
