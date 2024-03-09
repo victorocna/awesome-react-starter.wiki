@@ -1,1 +1,0 @@
-This starter pack includes a [React Recaptcha package](https://www.npmjs.com/package/react-google-recaptcha) to help you protect public forms against fraud and abuse.
