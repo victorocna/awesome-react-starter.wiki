@@ -1,6 +1,6 @@
 This template includes the [merge-class-names package](https://www.npmjs.com/package/merge-class-names) by default.
 
-To conditionally add classes in any of your React components:
+To conditionally add CSS classes in any of your React components:
 
 1. import the optimized package from the `lib` folder
 2. use the `classnames` function with truthy conditions
