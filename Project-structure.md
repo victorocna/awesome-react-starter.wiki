@@ -1,8 +1,9 @@
-Welcome to this project's structure overview. Keep in mind project structure is highly subjective.
+A common project structure is a huge advantage while working in a team project. Some of these advantages are:
 
-Having a single and simple project structure that every team member adheres to is a **huge advantage**.
-
-The goal of this project structure is to keep important files easily discoverable.
+- promotes consistency across the codebase
+- improves code readability
+- avoids ambiguities and reduces bugs
+- leads to more efficient, readable, and maintainable code
 
 ## Folders
 
