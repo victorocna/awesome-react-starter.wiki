@@ -1,5 +1,3 @@
-This template includes [Tailwindcss](https://tailwindcss.com/) by default, which [supports dark mode](https://tailwindcss.com/docs/dark-mode) as a fist-class feature.
-
 In next.js. if you want to allow your users to toggle between light and dark mode it gets a little more complicated.
 That's because everything is rendered on the server first and there's no way the server knows the individual users preferences.
 
@@ -81,6 +79,7 @@ export default ThemeToggle;
 
 5. use it in the classes of your components with the `dark:` class prefix
 
+This template includes [Tailwindcss](https://tailwindcss.com/) by default, which [supports dark mode](https://tailwindcss.com/docs/dark-mode) as a fist-class feature.
 Example of a profile component with dark mode support:
 
 ```jsx
