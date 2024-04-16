@@ -22,9 +22,58 @@ module.exports = {
 
 `npm install next-themes`
 
+3. 
 
+```jsx
+import { ThemeProvider } from 'next-themes';
 
-2. use it in the classes of your components with the `dark:` class prefix
+function MyApp({ Component, pageProps }) {
+  return (
+    <ThemeProvider enableSystem={true} attribute="class">
+      <Component {...pageProps} />
+    </ThemeProvider>
+  );
+}
+
+export default MyApp;
+```
+
+4. Add a mode toggle
+
+```jsx
+import { useTheme } from 'next-themes';
+import React, { useEffect, useState } from 'react';
+
+const ThemeToggle = () => {
+  const { systemTheme, theme, setTheme } = useTheme();
+  const [mounted, setMounted] = useState(false);
+
+  useEffect(() => {
+    setMounted(true);
+  }, []);
+
+  if (!mounted) return null;
+  const currentTheme = theme === 'system' ? systemTheme : theme;
+
+  return (
+    <>
+      {currentTheme === 'light' ? (
+        <button onClick={() => setTheme('dark')}>
+          <i className="fa-regular fa-moon"></i>
+        </button>
+      ) : (
+        <button onClick={() => setTheme('light')}>
+          <i className="fa-regular fa-sun"></i>
+        </button>
+      )}
+    <>
+  );
+};
+
+export default ThemeToggle;
+```
+
+5. use it in the classes of your components with the `dark:` class prefix
 
 Example of a profile component with dark mode support:
 
