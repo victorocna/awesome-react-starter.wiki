@@ -4,21 +4,21 @@ To add dark mode support in your project:
 
 1. enable dark mode support in `tailwind.config.js` file
 
+```jsx
+module.exports = {
+  darkMode: 'class',
+  content: [
+    './pages/**/*.{js,ts,jsx,tsx}',
+    './components/**/*.{js,ts,jsx,tsx}',
+  ],
+  theme: {
+    extend: {},
+  },
+  plugins: [],
+};
+```jsx
 
-`module.exports = {`
-  `darkMode: 'class',`
-  `content: [`
-    `'./pages/**/*.{js,ts,jsx,tsx}',`
-    `'./components/**/*.{js,ts,jsx,tsx}',`
-  `],`
-  `theme: {`
-    `extend: {},`
-  `},`
-  `plugins: [],`
-`};`
-
-
-2. Start by installing next-themes:
+2. Install next-themes:
 
 
 
