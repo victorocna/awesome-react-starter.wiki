@@ -1,4 +1,4 @@
-In next.js. if you want to allow your users to toggle between light and dark mode it gets a little more complicated.
+In Next.js if you want to allow your users to toggle between light and dark mode it gets a little more complicated.
 That's because everything is rendered on the server first and there's no way the server knows the individual users preferences.
 
 For light or dark mode you have to wait until you load the site in the browser to read those from local storage. 
