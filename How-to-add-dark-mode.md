@@ -6,7 +6,12 @@ The problem you could have is a flash or a flicker of light because you might be
 
 To add dark mode support in your project:
 
-1. Enable dark mode support in `tailwind.config.js` file using `darkMode: 'class'`
+1. Install next-themes:
+```jsx
+npm install next-themes
+```
+
+2. Enable dark mode support in `tailwind.config.js` file using `darkMode: 'class'`
 
 ```jsx
 module.exports = {
@@ -22,10 +27,6 @@ module.exports = {
 };
 ```
 
-2. Install next-themes:
-```jsx
-npm install next-themes
-```
 3. Add the `ThemeProvider` to your root layout.
 
 ```jsx
