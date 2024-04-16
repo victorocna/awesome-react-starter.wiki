@@ -3,6 +3,27 @@ This template includes [Tailwindcss](https://tailwindcss.com/) by default, which
 To add dark mode support in your project:
 
 1. enable dark mode support in `tailwind.config.js` file
+
+
+`module.exports = {`
+  `darkMode: 'class',`
+  `content: [`
+    `'./pages/**/*.{js,ts,jsx,tsx}',`
+    `'./components/**/*.{js,ts,jsx,tsx}',`
+  `],`
+  `theme: {`
+    `extend: {},`
+  `},`
+  `plugins: [],`
+`};`
+
+
+2. Start by installing next-themes:
+
+
+
+
+
 2. use it in the classes of your components with the `dark:` class prefix
 
 Example of a profile component with dark mode support:
