@@ -2,7 +2,7 @@ In next.js. if you want to allow your users to toggle between light and dark mod
 That's because everything is rendered on the server first and there's no way the server knows the individual users preferences.
 
 For light or dark mode you have to wait until you load the site in the browser to read those from local storage. 
-What can happen the problem you could have is a flash or a flicker of light because you might be loading in the light mode from the server render and yet the user's preference is dark or vice versa. A helpful package called `next-themes` can fix this issue. 
+The problem you could have is a flash or a flicker of light because you might be loading in the light mode from the server render and yet the user's preference is dark or vice versa. A helpful package called `next-themes` can fix this issue. 
 
 To add dark mode support in your project:
 
