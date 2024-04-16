@@ -11,6 +11,7 @@ To add dark mode support in your project:
 npm install next-themes
 ```
 
+
 2. Enable dark mode support in `tailwind.config.js` file using `darkMode: 'class'`
 
 ```jsx
@@ -26,6 +27,7 @@ module.exports = {
   plugins: [],
 };
 ```
+
 
 3. Add the `ThemeProvider` to your root layout.
 
