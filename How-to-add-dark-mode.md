@@ -6,7 +6,7 @@ What can happen the problem you could have is a flash or a flicker of light beca
 
 To add dark mode support in your project:
 
-1. enable dark mode support in `tailwind.config.js` file
+1. enable dark mode support in `tailwind.config.js` file using `darkMode: 'class'`
 
 ```jsx
 module.exports = {
