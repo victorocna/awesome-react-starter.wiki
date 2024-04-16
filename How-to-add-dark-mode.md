@@ -25,9 +25,9 @@ module.exports = {
 ```
 
 2. Install next-themes:
-
-`npm install next-themes`
-
+```jsx
+npm install next-themes
+```
 3. Add the `ThemeProvider` to your root layout.
 
 ```jsx
