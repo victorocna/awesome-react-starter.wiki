@@ -80,6 +80,7 @@ export default ThemeToggle;
 5. use it in the classes of your components with the `dark:` class prefix
 
 This template includes [Tailwindcss](https://tailwindcss.com/) by default, which [supports dark mode](https://tailwindcss.com/docs/dark-mode) as a fist-class feature.
+
 Example of a profile component with dark mode support:
 
 ```jsx
