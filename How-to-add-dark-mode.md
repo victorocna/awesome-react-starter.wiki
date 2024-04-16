@@ -6,7 +6,7 @@ What can happen the problem you could have is a flash or a flicker of light beca
 
 To add dark mode support in your project:
 
-1. enable dark mode support in `tailwind.config.js` file using `darkMode: 'class'`
+1. Enable dark mode support in `tailwind.config.js` file using `darkMode: 'class'`
 
 ```jsx
 module.exports = {
@@ -77,7 +77,7 @@ const ThemeToggle = () => {
 export default ThemeToggle;
 ```
 
-5. use it in the classes of your components with the `dark:` class prefix
+5. Use it in the classes of your components with the `dark:` class prefix
 
 This template includes [Tailwindcss](https://tailwindcss.com/) by default, which [supports dark mode](https://tailwindcss.com/docs/dark-mode) as a fist-class feature.
 
