@@ -16,11 +16,11 @@ module.exports = {
   },
   plugins: [],
 };
-```jsx
+```
 
 2. Install next-themes:
 
-
+`npm install next-themes`
 
 
 
