@@ -65,12 +65,18 @@ const ThemeToggle = () => {
   return (
     <div>
       {currentTheme === 'light' ? (
-        <button onClick={() => setTheme('dark')}>
-          <i className="fa-regular fa-moon"></i>
+        <button
+          onClick={() => setTheme('dark')}
+          className="hover:bg-gray-100 text-xl hover:text-gray-900 text-gray-500 rounded-lg p-1 w-9 h-9 flex justify-center items-center"
+        >
+          <i className="fa-regular fa-sun-bright"></i>
         </button>
       ) : (
-        <button onClick={() => setTheme('light')}>
-          <i className="fa-regular fa-sun"></i>
+        <button
+          onClick={() => setTheme('light')}
+          className="text-gray-400 text-xl hover:text-gray-200 hover:bg-gray-700 rounded-lg p-1 w-9 h-9 flex justify-center items-center"
+        >
+          <i className="fa-regular fa-moon-stars"></i>
         </button>
       )}
     </div>
@@ -78,6 +84,7 @@ const ThemeToggle = () => {
 };
 
 export default ThemeToggle;
+
 ```
 
 5. Use it in the classes of your components with the `dark:` class prefix
