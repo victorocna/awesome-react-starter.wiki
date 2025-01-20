@@ -63,7 +63,7 @@ const ThemeToggle = () => {
   const currentTheme = theme === 'system' ? systemTheme : theme;
 
   return (
-    <>
+    <div>
       {currentTheme === 'light' ? (
         <button onClick={() => setTheme('dark')}>
           <i className="fa-regular fa-moon"></i>
@@ -73,7 +73,7 @@ const ThemeToggle = () => {
           <i className="fa-regular fa-sun"></i>
         </button>
       )}
-    <>
+    </div>
   );
 };
 
